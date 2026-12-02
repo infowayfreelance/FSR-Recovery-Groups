@@ -4,14 +4,13 @@ import Link from "next/link";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { QuoteForm } from "@/components/QuoteForm";
-import { ReviewsSlider } from "@/components/ReviewsSlider";
 import { GoogleMapEmbed } from "@/components/GoogleMapEmbed";
 import { Eyebrow, FaqAccordion, SectionHeading } from "@/components/ServicePage";
 import { business } from "@/data/business";
 import { getServiceNavigation } from "@/data/services";
 
 const title = "Car Recovery Darlington | 24/7 Breakdown & Towing | FSR";
-const description = "Car recovery in Darlington, 24 hours a day. FSR Recovery Group recovers cars and light vans after breakdowns and accidents. Call or WhatsApp for help.";
+const description = "Car recovery and towing in Darlington, 24 hours a day. FSR Recovery Group recovers cars and light vans after breakdowns and accidents. Call or WhatsApp.";
 const path = "/";
 
 export const metadata: Metadata = {
@@ -183,7 +182,7 @@ const schema = {
       "@id": "https://fsrrecoverygroups.co.uk/#webpage",
       url: "https://fsrrecoverygroups.co.uk/",
       name: title,
-      description,
+      description: "Car recovery in Darlington, 24 hours a day. FSR Recovery Group recovers cars and light vans after breakdowns and accidents. Call or WhatsApp for help.",
       isPartOf: {
         "@type": "WebSite",
         "@id": "https://fsrrecoverygroups.co.uk/#website",
@@ -196,56 +195,96 @@ const schema = {
     {
       "@type": "FAQPage",
       "@id": "https://fsrrecoverygroups.co.uk/#faq",
-      mainEntity: [
+      "mainEntity": [
         {
           "@type": "Question",
-          name: "Is your car recovery in Darlington available 24/7?",
-          acceptedAnswer: {
+          "name": "Is your car recovery in Darlington available 24/7?",
+          "acceptedAnswer": {
             "@type": "Answer",
-            text: "Yes. We provide recovery 24 hours a day, including overnight and weekends. Call or WhatsApp us whenever you need help.",
-          },
+            "text": "Yes. We provide recovery 24 hours a day, including overnight and weekends. Call or WhatsApp us whenever you need help."
+          }
         },
         {
           "@type": "Question",
-          name: "What information do I need to give when I call?",
-          acceptedAnswer: {
+          "name": "What information do I need to give when I call?",
+          "acceptedAnswer": {
             "@type": "Answer",
-            text: "Tell us your exact location, your car's make and model, what has happened and where you'd like it taken, if you know.",
-          },
+            "text": "Tell us your exact location, your car's make and model, what has happened and where you'd like it taken, if you know."
+          }
         },
         {
           "@type": "Question",
-          name: "Where can you take my car?",
-          acceptedAnswer: {
+          "name": "Where can you take my car?",
+          "acceptedAnswer": {
             "@type": "Answer",
-            text: "We can take it to an agreed garage, a body repair centre, your home address or another suitable destination.",
-          },
+            "text": "We can take it to an agreed garage, a body repair centre, your home address or another suitable destination."
+          }
         },
         {
           "@type": "Question",
-          name: "Can you recover a car that won't start or has been in an accident?",
-          acceptedAnswer: {
+          "name": "Can you recover a car that won't start or has been in an accident?",
+          "acceptedAnswer": {
             "@type": "Answer",
-            text: "Yes. If a car can't be started or isn't safe to drive, we can arrange recovery. After a collision, contact the emergency services first if anyone is hurt or in danger. Then call us once the scene is safe.",
-          },
+            "text": "Yes. If a car can't be started or isn't safe to drive, we can arrange recovery. After a collision, contact the emergency services first if anyone is hurt or in danger. Then call us once the scene is safe."
+          }
         },
         {
           "@type": "Question",
-          name: "Which vehicles can you recover?",
-          acceptedAnswer: {
+          "name": "Which vehicles can you recover?",
+          "acceptedAnswer": {
             "@type": "Answer",
-            text: "We recover cars, light vans, 4x4s and SUVs. If you're unsure whether we can take yours, call us with the details and we'll confirm.",
-          },
+            "text": "We recover cars, light vans, 4x4s and SUVs. If you're unsure whether we can take yours, call us with the details and we'll confirm."
+          }
         },
         {
           "@type": "Question",
-          name: "How much does car recovery cost?",
-          acceptedAnswer: {
+          "name": "How much does car recovery cost?",
+          "acceptedAnswer": {
             "@type": "Answer",
-            text: "The cost depends on your car, where it is, where it's going and what the recovery involves. Call or WhatsApp us with those details and we'll discuss a quote before work begins.",
-          },
+            "text": "The cost depends on your car, where it is, where it's going and what the recovery involves. Call or WhatsApp us with those details and we'll discuss a quote before work begins."
+          }
         },
-      ],
+        {
+          "@type": "Question",
+          "name": "Do you offer towing in Darlington as well as car recovery?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Whether you call it towing or recovery, we load your car onto our recovery vehicle and take it to a garage, your home or another agreed address. Call +44 7888 502989 or WhatsApp us with where the car is and where it needs to go."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you take my car to a garage that is closed?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ask the garage first where the car and keys should be left out of hours, and pass that on when you call. If the garage can't receive it yet, we can talk about taking it to your home or another agreed address first."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which Darlington postcodes do you cover?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Darlington is in the DL1 (east of the town) and DL3 (west, including Faverdale) postcode districts, with DL2 covering newer estates and nearby villages (DL postcode area – Wikipedia). We cover all of these from our base in DL3; give us the full postcode when you call."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you recover a car from a car park or retail park?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Often, yes. Tell us the car park's name, which level or row the car is on and whether there is a height barrier. If the recovery vehicle can't get in, we'll talk you through the options before we set off."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "I've broken down on the A1(M) or A66 near Darlington. What should I do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Get yourself and any passengers safe first, as the Highway Code, rules 275 to 287 explain, and call 999 if anyone is in danger. Then call +44 7888 502989 with the road, your direction of travel and the nearest junction or marker post. See our A1(M) and A66 pages for more."
+          }
+        }
+      ]
     },
   ],
 };
@@ -361,30 +400,17 @@ const whyChoose = [
 ];
 
 const homepageFaqs = [
-  {
-    question: "Is your car recovery in Darlington available 24/7?",
-    answer: "Yes. We provide recovery 24 hours a day, including overnight and weekends. Call or WhatsApp us whenever you need help.",
-  },
-  {
-    question: "What information do I need to give when I call?",
-    answer: "Tell us your exact location, your car's make and model, what has happened and where you'd like it taken, if you know.",
-  },
-  {
-    question: "Where can you take my car?",
-    answer: "We can take it to an agreed garage, a body repair centre, your home address or another suitable destination.",
-  },
-  {
-    question: "Can you recover a car that won't start or has been in an accident?",
-    answer: "Yes. If a car can't be started or isn't safe to drive, we can arrange recovery. After a collision, contact the emergency services first if anyone is hurt or in danger. Then call us once the scene is safe.",
-  },
-  {
-    question: "Which vehicles can you recover?",
-    answer: "We recover cars, light vans, 4x4s and SUVs. If you're unsure whether we can take yours, call us with the details and we'll confirm.",
-  },
-  {
-    question: "How much does car recovery cost?",
-    answer: "The cost depends on your car, where it is, where it's going and what the recovery involves. Call or WhatsApp us with those details and we'll discuss a quote before work begins.",
-  },
+  { question: "Is your car recovery in Darlington available 24/7?", answer: <>{"Yes. We provide recovery 24 hours a day, including overnight and weekends. Call or WhatsApp us whenever you need help."}</> },
+  { question: "What information do I need to give when I call?", answer: <>{"Tell us your exact location, your car's make and model, what has happened and where you'd like it taken, if you know."}</> },
+  { question: "Where can you take my car?", answer: <>{"We can take it to an agreed garage, a body repair centre, your home address or another suitable destination."}</> },
+  { question: "Can you recover a car that won't start or has been in an accident?", answer: <>{"Yes. If a car can't be started or isn't safe to drive, we can arrange recovery. After a collision, contact the emergency services first if anyone is hurt or in danger. Then call us once the scene is safe."}</> },
+  { question: "Which vehicles can you recover?", answer: <>{"We recover cars, light vans, 4x4s and SUVs. If you're unsure whether we can take yours, call us with the details and we'll confirm."}</> },
+  { question: "How much does car recovery cost?", answer: <>{"The cost depends on your car, where it is, where it's going and what the recovery involves. Call or WhatsApp us with those details and we'll discuss a quote before work begins."}</> },
+  { question: "Do you offer towing in Darlington as well as car recovery?", answer: <>{"Yes. Whether you call it towing or recovery, we load your car onto our recovery vehicle and take it to a garage, your home or another agreed address. Call +44 7888 502989 or WhatsApp us with where the car is and where it needs to go."}</> },
+  { question: "Can you take my car to a garage that is closed?", answer: <>{"Ask the garage first where the car and keys should be left out of hours, and pass that on when you call. If the garage can't receive it yet, we can talk about taking it to your home or another agreed address first."}</> },
+  { question: "Which Darlington postcodes do you cover?", answer: <>{"Darlington is in the DL1 (east of the town) and DL3 (west, including Faverdale) postcode districts, with DL2 covering newer estates and nearby villages ("}<a href="https://en.wikipedia.org/wiki/DL_postcode_area" target="_blank" rel="noopener" className="font-semibold text-red hover:underline">{"DL postcode area – Wikipedia"}</a>{"). We cover all of these from our base in DL3; give us the full postcode when you call."}</> },
+  { question: "Can you recover a car from a car park or retail park?", answer: <>{"Often, yes. Tell us the car park's name, which level or row the car is on and whether there is a height barrier. If the recovery vehicle can't get in, we'll talk you through the options before we set off."}</> },
+  { question: "I've broken down on the A1(M) or A66 near Darlington. What should I do?", answer: <>{"Get yourself and any passengers safe first, as the "}<a href="https://www.gov.uk/guidance/the-highway-code/breakdowns-and-incidents-274-to-287" target="_blank" rel="noopener" className="font-semibold text-red hover:underline">{"Highway Code, rules 275 to 287"}</a>{" explain, and call 999 if anyone is in danger. Then call +44 7888 502989 with the road, your direction of travel and the nearest junction or marker post. See our "}<Link href="/areas/a1m" className="font-semibold text-red hover:underline">{"A1(M)"}</Link>{" and "}<Link href="/areas/a66" className="font-semibold text-red hover:underline">{"A66"}</Link>{" pages for more."}</> },
 ];
 
 const areas = [
@@ -563,7 +589,8 @@ export default function Home() {
                 <Link href="/services/vehicle-transporting" className="font-semibold text-red hover:underline">
                   Vehicle transporting
                 </Link>{" "}
-                covers collections, garage runs and relocations between agreed addresses.
+                covers collections, garage runs and relocations between agreed addresses.{" "}
+                <>{"Our "}<Link href="/blog" className="font-semibold text-red hover:underline">{"breakdown guides"}</Link>{" explain what to do in the most common situations, from a flat battery on a cold morning to a car stuck in snow."}</>
               </p>
               <div className="mb-8 grid gap-4 sm:grid-cols-2">
                 <div className="rounded-2xl border border-navy/10 p-5">
@@ -658,6 +685,8 @@ export default function Home() {
           </div>
         </section>
 
+        <HomepageGuidance section={guidance[0]} />
+
         {/* ── Services (Dark Cards) ── */}
         <section id="services" className="bg-navy py-20">
           <div className="container-site">
@@ -747,10 +776,9 @@ export default function Home() {
             <div className="mx-auto max-w-3xl text-center">
               <p className="mb-3 font-bold text-red-dark">Customer Feedback</p>
               <h2 className="mb-3 text-3xl font-extrabold text-navy lg:text-4xl">What Our Customers Say</h2>
-              <p className="text-sm text-navy/50">Hover or tap to pause</p>
+              <p className="text-sm text-navy/50"><a href="https://www.google.com/maps/search/?api=1&query=FSR+Recovery+Group+135+Gladstone+St+Darlington+DL3+6LB" target="_blank" rel="noopener" className="font-semibold text-red hover:underline">Read what customers say about FSR Recovery Group on Google.</a></p>
             </div>
           </div>
-          <ReviewsSlider />
         </section>
 
         {/* ── Areas ── */}
@@ -763,7 +791,8 @@ export default function Home() {
                 We&rsquo;re based at 135 Gladstone Street, Darlington DL3 6LB. We recover cars from town
                 centre streets, residential roads, car parks, retail parks and industrial estates in
                 and around the town. That includes Cockerton, Mowden, Harrowgate Hill, Faverdale and
-                Morton Park.
+                Morton Park.{" "}
+                <>{"Darlington addresses are in the DL1 (east of the town) and DL3 (west, including Faverdale) postcode districts, with DL2 covering newer estates and nearby villages ("}<a href="https://en.wikipedia.org/wiki/DL_postcode_area" target="_blank" rel="noopener" className="font-semibold text-red hover:underline">{"DL postcode area – Wikipedia"}</a>{"). Giving us the full postcode helps us find you first time."}</>
               </p>
               <p className="mb-6 leading-8 text-slate-400">
                 The A1(M) runs along the west side of Darlington, and the A66 leads east towards
@@ -806,6 +835,8 @@ export default function Home() {
             </div>
           </div>
         </section>
+
+        <HomepageGuidance section={guidance[1]} />
 
         {/* ── Map ── */}
         <section className="bg-slate-50 py-16">
@@ -871,6 +902,8 @@ export default function Home() {
           </div>
         </section>
 
+        <HomepageGuidance section={guidance[2]} />
+
         {/* ── Homepage FAQs ── */}
         <section className="bg-slate-50 py-16 sm:py-24">
           <div className="container-site">
@@ -918,5 +951,24 @@ export default function Home() {
 
       <Footer />
     </>
+  );
+}
+
+const guidance = [
+  { title: "Towing in Darlington: To a Garage, Your Home or a Body Shop", content: <><p className="my-4 leading-7 text-navy/70"><>{"Towing and car recovery are the same job for us: we load your car onto our recovery vehicle and take it where it needs to go. To plan the tow, tell us:"}</></p><ul className="my-5 space-y-3 pl-6 list-disc"><li><><strong><>{"whether the car rolls, steers and brakes,"}</></strong>{" whether it will go into neutral, and whether you have the keys;"}</></li><li><><strong><>{"whether it is an automatic or a 4x4,"}</></strong>{" so we can plan how it is loaded;"}</></li><li><><strong><>{"where it is going"}</></strong>{" and whether the garage is expecting it. If the garage will be closed when we arrive, ask them where the car and keys should be left."}</></li></ul><p className="my-4 leading-7 text-navy/70"><>{"If the car can't go straight to the garage, we can take it home first. Planned moves between addresses are covered by "}<Link href="/services/vehicle-transporting" className="font-semibold text-red hover:underline">{"vehicle transporting"}</Link>{"; breakdowns by "}<Link href="/services/vehicle-breakdown-recovery" className="font-semibold text-red hover:underline">{"24/7 vehicle breakdown recovery"}</Link>{"."}</></p></> },
+  { title: "What the Price of a Recovery Depends On", content: <><p className="my-4 leading-7 text-navy/70"><>{"We discuss a quote with you before any work begins. What affects it:"}</></p><ul className="my-5 space-y-3 pl-6 list-disc"><li><><strong><>{"distance"}</></strong>{" from where the car is to where it is going;"}</></li><li><><strong><>{"access,"}</></strong>{" for example a multi-storey car park with a height barrier, a narrow lane or a car in a ditch that needs a "}<Link href="/services/winch-out" className="font-semibold text-red hover:underline">{"winch out"}</Link>{" first;"}</></li><li><><strong><>{"the car's condition:"}</></strong>{" a car that won't roll or steer, or has no keys, takes more work to load;"}</></li><li><><strong><>{"what you need:"}</></strong>{" one trip, or a trip home now and to the garage later."}</></li></ul></> },
+  { title: "Breakdown Guides for Darlington Drivers", content: <><ul className="my-5 space-y-3 pl-6 list-disc"><li><><strong><>{"Winter:"}</></strong>{" "}<Link href="/blog/car-stuck-in-snow-what-to-do" className="font-semibold text-red hover:underline">{"car stuck in snow"}</Link>{" · "}<Link href="/blog/flat-battery-cold-morning" className="font-semibold text-red hover:underline">{"flat battery on a cold morning"}</Link>{" · "}<Link href="/blog/broken-down-on-the-a66-in-winter" className="font-semibold text-red hover:underline">{"broken down on the A66 in winter"}</Link></></li><li><><strong><>{"Main roads:"}</></strong>{" "}<Link href="/blog/broken-down-on-the-a1m" className="font-semibold text-red hover:underline">{"broken down on the A1(M)"}</Link>{" · "}<Link href="/blog/broken-down-on-the-a19" className="font-semibold text-red hover:underline">{"broken down on the A19"}</Link></></li><li><><strong><>{"Car problems:"}</></strong>{" "}<Link href="/blog/car-overheating-while-driving" className="font-semibold text-red hover:underline">{"car overheating while driving"}</Link>{" · "}<Link href="/blog/car-wont-start-but-battery-is-fine" className="font-semibold text-red hover:underline">{"car won't start but the battery is fine"}</Link>{" · "}<Link href="/blog/clutch-gone-drive-or-recovery" className="font-semibold text-red hover:underline">{"clutch gone: drive or recovery?"}</Link>{" · "}<Link href="/blog/run-out-of-fuel-what-to-do" className="font-semibold text-red hover:underline">{"run out of fuel"}</Link>{" · "}<Link href="/blog/winch-out-vs-recovery-stuck-in-mud" className="font-semibold text-red hover:underline">{"stuck in mud: winch out or recovery?"}</Link></></li><li><><strong><>{"After a collision:"}</></strong>{" "}<Link href="/blog/after-a-car-accident-county-durham" className="font-semibold text-red hover:underline">{"what to do after a car accident in County Durham"}</Link></></li></ul></> },
+];
+
+function HomepageGuidance({ section }: { section: typeof guidance[number] }) {
+  return (
+    <section className="bg-white py-20">
+      <div className="container-site mx-auto max-w-3xl">
+        <div className="fade-up mb-10 text-center">
+          <h2 className="text-3xl font-extrabold text-navy lg:text-4xl">{section.title}</h2>
+        </div>
+        <div className="fade-up space-y-4 leading-7 text-navy/70">{section.content}</div>
+      </div>
+    </section>
   );
 }
