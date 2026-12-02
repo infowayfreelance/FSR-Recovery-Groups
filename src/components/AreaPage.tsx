@@ -52,6 +52,8 @@ export type AreaPageContent = {
   /** Overrides for the shared services grid heading/intro; falls back to generic copy if omitted. */
   servicesHeading?: string;
   servicesIntro?: string;
+  /** Optional page-specific service card descriptions; shared defaults remain unchanged. */
+  serviceDescriptions?: Record<string, string>;
   /** Optional photo gallery section. Omit to skip the section. */
   galleryTitle?: string;
   galleryIntro?: string;
@@ -115,11 +117,12 @@ function AreaSchema({ content, path, schemaOverride }: { content: AreaPageConten
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />;
 }
 
-export function AreaPageLayout({ content, path, afterIntro, afterSituations, schema }: {
+export function AreaPageLayout({ content, path, afterIntro, afterSituations, afterFeatured, schema }: {
   content: AreaPageContent;
   path: string;
   afterIntro?: React.ReactNode;
   afterSituations?: React.ReactNode;
+  afterFeatured?: React.ReactNode;
   schema?: Record<string, unknown>;
 }) {
   return (
@@ -219,6 +222,8 @@ export function AreaPageLayout({ content, path, afterIntro, afterSituations, sch
         </section>
       ))}
 
+      {afterFeatured}
+
       {/* Why choose us */}
       {content.whyChoose && content.whyChoose.length > 0 && (
         <section className="py-16 sm:py-24">
@@ -315,7 +320,7 @@ export function AreaPageLayout({ content, path, afterIntro, afterSituations, sch
               <Link key={s.key} href={serviceNavigation.find((n) => n.key === s.key)?.href ?? "/services"} className="fade-up block rounded-3xl border border-white/10 bg-white/[.06] p-6 transition hover:-translate-y-1 hover:border-red/50">
                 <i className={`${s.icon} mb-5 text-2xl text-red`} />
                 <h3 className="mb-2 text-xl font-bold">{s.title}</h3>
-                <p className="leading-7 text-white/70">{s.text}</p>
+                <p className="leading-7 text-white/70">{content.serviceDescriptions?.[s.key] ?? s.text}</p>
                 <span className="mt-5 inline-block text-sm font-bold text-red">Learn more <i className="fa-solid fa-arrow-right ml-1" /></span>
               </Link>
             ))}
