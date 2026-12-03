@@ -463,7 +463,7 @@ export default function Home() {
                   <span className="tracking-tight text-amber-400" aria-hidden="true">
                     ★★★★★
                   </span>
-                  <span className="text-navy/60 underline underline-offset-2">(84) Google reviews</span>
+                  <span className="text-navy/60 underline underline-offset-2">(90) Google reviews</span>
                 </span>
               </a>
               <p className="mb-5 inline-flex flex-wrap items-center gap-2 rounded-full border border-red/30 bg-red/15 px-3 py-1.5 text-xs font-semibold text-red-100 sm:px-4 sm:py-2 sm:text-sm">
