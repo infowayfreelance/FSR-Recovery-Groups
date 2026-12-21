@@ -475,7 +475,7 @@ export default function Home() {
               </h1>
               <p className="mb-6 text-base text-white/80 sm:mb-8 sm:text-lg">
                 FSR Recovery Group provides car recovery in Darlington 24 hours a day, from our base
-                at 135 Gladstone Street. If your car has broken down, won&rsquo;t start or has been
+                at 135 Gladstone St. If your car has broken down, won&rsquo;t start or has been
                 damaged in a collision, call or message us on WhatsApp. Tell us where you are, what
                 happened and where the car needs to go, and we&rsquo;ll arrange recovery to a garage,
                 your home or another agreed destination.
@@ -788,7 +788,7 @@ export default function Home() {
               <p className="mb-3 font-bold text-red-dark">Coverage</p>
               <h2 className="mb-5 text-3xl font-extrabold lg:text-4xl">Supporting Drivers Across the Region</h2>
               <p className="mb-6 leading-8 text-slate-400">
-                We&rsquo;re based at 135 Gladstone Street, Darlington DL3 6LB. We recover cars from town
+                We&rsquo;re based at 135 Gladstone St, Darlington DL3 6LB, United Kingdom. We recover cars from town
                 centre streets, residential roads, car parks, retail parks and industrial estates in
                 and around the town. That includes Cockerton, Mowden, Harrowgate Hill, Faverdale and
                 Morton Park.{" "}
