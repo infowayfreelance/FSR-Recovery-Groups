@@ -345,7 +345,7 @@ export default function ServicesPage() {
             <div className="fade-up">
               <h2 className="mb-4 text-3xl font-extrabold text-navy lg:text-4xl">Recovery Across Darlington and the North East</h2>
               <p className="leading-7 text-navy/70">
-                We’re based at 135 Gladstone Street, Darlington, and recover vehicles from homes, car parks, industrial estates and the roadside across the region. Towns we cover include{" "}
+                We’re based at 135 Gladstone St, Darlington, and recover vehicles from homes, car parks, industrial estates and the roadside across the region. Towns we cover include{" "}
                 <Link href="/" className="font-semibold text-red hover:underline">Darlington</Link>,{" "}
                 <Link href="/areas/durham" className="font-semibold text-red hover:underline">Durham</Link>,{" "}
                 <Link href="/areas/newcastle" className="font-semibold text-red hover:underline">Newcastle</Link>,{" "}

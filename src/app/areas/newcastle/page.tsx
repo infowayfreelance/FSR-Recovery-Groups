@@ -28,7 +28,7 @@ const content: AreaPageContent = {
   introParagraphs: [
     "Newcastle's busy Quayside, city centre one-way system and the approach roads around the Tyne and Redheugh bridges can turn a simple breakdown into a stressful situation. FSR Recovery Group responds to vehicle breakdowns throughout Newcastle upon Tyne, from the city centre out to Gosforth, Jesmond and beyond.",
     "We regularly assist drivers on the A1 Western Bypass and the A167 corridor that carries traffic into and out of the city, as well as on residential streets and retail park car parks. Wherever your vehicle has stopped, tell us your exact location and we'll confirm when we can reach you.",
-    "We're based at 135 Gladstone Street in Darlington and cover Newcastle as part of our wider North East service area, bringing the same careful vehicle handling and clear communication to every callout in the city.",
+    "We're based at 135 Gladstone St in Darlington and cover Newcastle as part of our wider North East service area, bringing the same careful vehicle handling and clear communication to every callout in the city.",
   ],
   localHighlightsTitle: "Newcastle Coverage Highlights",
   localHighlights: [
