@@ -647,7 +647,7 @@ export const blogPosts: BlogPost[] = [
       { type: "paragraph", text: <>{"Stop repeated attempts and describe the result to a professional. The battery may be unsuitable for a boost, or another fault may prevent starting. Roadside assessment or recovery to an agreed destination can be discussed once the location is safe."}</> },
       { type: "heading", level: 2, id: "flat-battery-contact-fsr-recovery-group", text: "Flat battery? Contact FSR Recovery Group" },
       { type: "paragraph", text: <>{"For help with a car that will not start around Darlington, County Durham, Teesside or North Yorkshire, call "}<strong>{"FSR Recovery Group"}</strong>{" on "}<strong><a href="tel:+447888502989" className="font-semibold text-red hover:underline">+44 7888 502989</a></strong>{" once you are safe. WhatsApp the same number with your location and vehicle details if appropriate."}</> },
-      { type: "paragraph", text: <>{"The base is 135 Gladstone Street, Darlington DL3 6LB, and roadside assistance is available 24/7. Use the "}<a href="https://fsrrecoverygroups.co.uk/contact" className="font-semibold text-red hover:underline">{"contact page"}</a>{" for other enquiries. For more practical guidance, visit the "}<a href="https://fsrrecoverygroups.co.uk/blog" className="font-semibold text-red hover:underline">{"FSR Recovery Group blog"}</a>{"."}</> },
+      { type: "paragraph", text: <>{"The base is 135 Gladstone St, Darlington DL3 6LB, and roadside assistance is available 24/7. Use the "}<a href="https://fsrrecoverygroups.co.uk/contact" className="font-semibold text-red hover:underline">{"contact page"}</a>{" for other enquiries. For more practical guidance, visit the "}<a href="https://fsrrecoverygroups.co.uk/blog" className="font-semibold text-red hover:underline">{"FSR Recovery Group blog"}</a>{"."}</> },
     ],
   },
   {
@@ -765,7 +765,7 @@ export const blogPosts: BlogPost[] = [
       { type: "paragraph", text: <>{"Yes. FSR Recovery Group provides 24/7 assistance for suitable out-of-fuel situations. Call with your location, vehicle and fuel details so arrangements can be confirmed. If you are trapped in danger, call 999 first rather than waiting for a recovery booking."}</> },
       { type: "heading", level: 2, id: "need-help-after-running-out-of-fuel", text: "Need help after running out of fuel?" },
       { type: "paragraph", text: <>{"Once you are safe, call "}<strong>{"FSR Recovery Group"}</strong>{" on "}<strong><a href="tel:+447888502989" className="font-semibold text-red hover:underline">+44 7888 502989</a></strong>{" or WhatsApp the same number. Begin with your location and direction, then describe the vehicle, fuel type and what happened. Mention passengers who need additional support."}</> },
-      { type: "paragraph", text: <>{"FSR Recovery Group is based at 135 Gladstone Street, Darlington DL3 6LB. For other enquiries, use the "}<a href="https://fsrrecoverygroups.co.uk/contact" className="font-semibold text-red hover:underline">{"contact page"}</a>{". Give clear details so the operator can confirm what help is appropriate for your stopping place and vehicle."}</> },
+      { type: "paragraph", text: <>{"FSR Recovery Group is based at 135 Gladstone St, Darlington DL3 6LB. For other enquiries, use the "}<a href="https://fsrrecoverygroups.co.uk/contact" className="font-semibold text-red hover:underline">{"contact page"}</a>{". Give clear details so the operator can confirm what help is appropriate for your stopping place and vehicle."}</> },
     ],
   },
   {
@@ -875,7 +875,7 @@ export const blogPosts: BlogPost[] = [
       { type: "paragraph", text: <>{"Yes. FSR Recovery Group provides 24/7 car and light-van recovery across its A1(M) service area. Call with your exact position and vehicle details so the operator can confirm arrangements. Emergency assistance comes first if you are still in danger."}</> },
       { type: "heading", level: 2, id: "calling-for-recovery-on-the-a1-m", text: "Calling for recovery on the A1(M)" },
       { type: "paragraph", text: <>{"Once you are safe, call "}<strong>{"FSR Recovery Group"}</strong>{" on "}<strong><a href="tel:+447888502989" className="font-semibold text-red hover:underline">+44 7888 502989</a></strong>{". Have your direction, junction or location reference, vehicle details and proposed destination ready. Say whether anybody needs additional help and whether the emergency services are already involved."}</> },
-      { type: "paragraph", text: <>{"The base is 135 Gladstone Street, Darlington DL3 6LB. For a non-emergency enquiry, use the "}<a href="https://fsrrecoverygroups.co.uk/contact" className="font-semibold text-red hover:underline">{"contact page"}</a>{". When you call from the roadside, begin with your current position so the operator can confirm the next steps for your vehicle."}</> },
+      { type: "paragraph", text: <>{"The base is 135 Gladstone St, Darlington DL3 6LB. For a non-emergency enquiry, use the "}<a href="https://fsrrecoverygroups.co.uk/contact" className="font-semibold text-red hover:underline">{"contact page"}</a>{". When you call from the roadside, begin with your current position so the operator can confirm the next steps for your vehicle."}</> },
     ],
   },
   {
@@ -898,7 +898,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         question: "Do you cover the A66 near Scotch Corner and Bowes?",
-        answer: "Yes. FSR Recovery Group covers the A66 around Scotch Corner, Darlington, the approaches toward Barnard Castle, and Bowes Moor. Further toward Cumbria, call with your location so availability can be confirmed. The base is 135 Gladstone Street, Darlington DL3 6LB."
+        answer: "Yes. FSR Recovery Group covers the A66 around Scotch Corner, Darlington, the approaches toward Barnard Castle, and Bowes Moor. Further toward Cumbria, call with your location so availability can be confirmed. The base is 135 Gladstone St, Darlington DL3 6LB."
       },
       {
         question: "Should I stay in the car or get out?",
@@ -1066,7 +1066,7 @@ export const blogPosts: BlogPost[] = [
       { type: "paragraph", text: (
           <>{"Yes. "}
             <strong>{"FSR Recovery Group"}</strong>
-            {" covers the A66 around Scotch Corner, Darlington, the approaches toward Barnard Castle, and Bowes Moor. Further toward Cumbria, call with your location so availability can be confirmed. The base is 135 Gladstone Street, Darlington DL3 6LB."}</>
+            {" covers the A66 around Scotch Corner, Darlington, the approaches toward Barnard Castle, and Bowes Moor. Further toward Cumbria, call with your location so availability can be confirmed. The base is 135 Gladstone St, Darlington DL3 6LB."}</>
         ),
       },
       { type: "paragraph", text: (
